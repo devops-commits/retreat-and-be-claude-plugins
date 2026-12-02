@@ -1,6 +1,6 @@
 {
   "name": "retreat-and-be-hotels",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Search hotels and compare room offers, stay totals and cancellation terms. Indicative prices; no booking or payment.",
   "author": {
     "name": "Retreat & Be",
@@ -16,5 +16,5 @@
   ],
   "displayName": "Retreat & Be Hotels",
   "privacyPolicyUrl": "https://api.retreatandbe.com/chatgpt-hotels/privacy",
-  "icon": "./assets/icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }
