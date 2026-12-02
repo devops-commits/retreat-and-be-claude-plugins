@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "organiser": {
+      "type": "http",
+      "url": "https://api.retreatandbe.com/chatgpt-organiser/mcp"
+    }
+  }
+}

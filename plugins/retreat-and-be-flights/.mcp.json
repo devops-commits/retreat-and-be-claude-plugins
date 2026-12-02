@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flights": {
+      "type": "http",
+      "url": "https://api.retreatandbe.com/chatgpt-flights/mcp"
+    }
+  }
+}

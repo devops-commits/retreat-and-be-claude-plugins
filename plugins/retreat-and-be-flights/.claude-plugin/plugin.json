@@ -1,0 +1,20 @@
+{
+  "name": "retreat-and-be-flights",
+  "version": "1.0.0",
+  "description": "Search, verify and compare flight offers using confirmed airports, dates and traveller ages. No reservations, ticket issuance or payments.",
+  "author": {
+    "name": "Retreat & Be",
+    "url": "https://retreatandbe.com"
+  },
+  "homepage": "https://retreatandbe.com",
+  "repository": "https://github.com/devops-commits/retreat-and-be-claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "retreats",
+    "flights"
+  ],
+  "displayName": "Retreat & Be Flights",
+  "privacyPolicyUrl": "https://api.retreatandbe.com/chatgpt-flights/privacy",
+  "icon": "./assets/icon.png"
+}

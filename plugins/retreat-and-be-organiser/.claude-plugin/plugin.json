@@ -1,0 +1,20 @@
+{
+  "name": "retreat-and-be-organiser",
+  "version": "1.0.0",
+  "description": "Calculate retreat budgets, break-even points and preparation timelines from your own figures. No booking, publishing or payment.",
+  "author": {
+    "name": "Retreat & Be",
+    "url": "https://retreatandbe.com"
+  },
+  "homepage": "https://retreatandbe.com",
+  "repository": "https://github.com/devops-commits/retreat-and-be-claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "retreats",
+    "organiser"
+  ],
+  "displayName": "Retreat & Be Organiser",
+  "privacyPolicyUrl": "https://api.retreatandbe.com/chatgpt-organiser/privacy",
+  "icon": "./assets/icon.png"
+}
