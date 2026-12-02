@@ -24,4 +24,4 @@ Use the contact details in the linked service notice or [report a plugin issue](
 
 ## License
 
-The plugin instructions and configuration are MIT licensed. This does not grant rights to Retreat & Be trademarks, supplier content, or backend services. Those services retain their own terms and availability limits.
+Proprietary. You may install and use the unmodified plugin for personal or internal business purposes. Republishing, selling, sublicensing or redistributing modified plugin files requires written permission. Anthropic may review and distribute the plugin through its authorized directory. See [LICENSE](LICENSE) for the full terms. Earlier versions published under MIT retain their original license.

@@ -1,21 +1,45 @@
-MIT License
+Retreat & Be Proprietary Plugin License — version 1.0
 
-Copyright (c) 2026 Retreat & Be
+Copyright (c) 2026 Retreat & Be. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Scope
+This license covers the plugin instructions, configuration, documentation and
+bundled artwork distributed in this repository. It does not license backend
+source code, third-party supplier content or access to backend services beyond
+their applicable terms. No trademark rights are granted except displaying the
+bundled artwork as part of the unmodified plugin's identity.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Permitted use
+You may download, install and use the unmodified plugins with Claude, Cowork
+and Claude Code for your personal or internal business purposes. You may make
+copies reasonably necessary for installation, operation and backup. Normal
+Claude execution of the instructions and use of returned results are permitted;
+this license does not claim ownership of user inputs or generated outputs.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Distribution through Anthropic
+Anthropic and its authorized infrastructure providers may copy, host, scan,
+review, display and distribute these plugins to users through Anthropic's
+software directory and supported installation mechanisms on the publisher's
+behalf, subject to the applicable directory agreement. Users may retrieve the
+files through the publisher's repository or an authorized Anthropic channel.
+
+4. Restrictions
+Unless separately authorized in writing by Retreat & Be, you may not modify
+and redistribute the plugin files, republish them in another repository or
+catalog, sublicense them, sell them, or package them as another product.
+Keep this license and copyright notices with permitted copies. These
+restrictions apply only to the extent allowed by applicable law.
+
+5. Availability and warranty
+Backend availability and supplier results are not guaranteed. To the extent
+permitted by applicable law, the plugins are provided as is, without warranties
+of merchantability, fitness for a particular purpose or non-infringement.
+Nothing here excludes liability or rights that applicable law cannot exclude.
+
+6. Earlier versions
+This license applies to versions that carry it. It does not revoke permissions
+already granted under the MIT license for earlier published versions.
+
+7. Contact
+For additional permissions, contact Retreat & Be using the contact details at
+https://retreatandbe.com/fr/privacy or the support link in the plugin README.

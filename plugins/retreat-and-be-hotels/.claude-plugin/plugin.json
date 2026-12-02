@@ -1,6 +1,6 @@
 {
   "name": "retreat-and-be-hotels",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search hotels and compare room offers, stay totals and cancellation terms. Indicative prices; no booking or payment.",
   "author": {
     "name": "Retreat & Be",
@@ -8,7 +8,7 @@
   },
   "homepage": "https://retreatandbe.com",
   "repository": "https://github.com/devops-commits/retreat-and-be-claude-plugins",
-  "license": "MIT",
+  "license": "LicenseRef-Proprietary",
   "keywords": [
     "travel",
     "retreats",

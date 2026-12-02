@@ -9,19 +9,19 @@
       "name": "retreat-and-be-hotels",
       "source": "./plugins/retreat-and-be-hotels",
       "description": "Search hotels and compare room offers, stay totals and cancellation terms. Indicative prices; no booking or payment.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "retreat-and-be-flights",
       "source": "./plugins/retreat-and-be-flights",
       "description": "Search, verify and compare flight offers using confirmed airports, dates and traveller ages. No reservations, ticket issuance or payments.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "retreat-and-be-organiser",
       "source": "./plugins/retreat-and-be-organiser",
       "description": "Calculate retreat budgets, break-even points and preparation timelines from your own figures. No booking, publishing or payment.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ],
   "metadata": {
